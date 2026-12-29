@@ -1,0 +1,114 @@
+# ==============================
+# Secrets and Environment
+# ==============================
+.env
+.env.*
+!.env.example
+!.env.template
+*.pem
+*.key
+*.p12
+*.jks
+*.keystore
+credentials.json
+service-account*.json
+
+# ==============================
+# Backend - Java / Spring Boot
+# ==============================
+target/
+*.class
+HELP.md
+application-local.properties
+application-local.yml
+application-local.yaml
+application-secrets.properties
+application-secrets.yml
+
+# ==============================
+# Frontend - React / TypeScript
+# ==============================
+node_modules/
+dist/
+build/
+.vite/
+coverage/
+*.tsbuildinfo
+.eslintcache
+
+# ==============================
+# IDE - Android Studio / VS Code
+# ==============================
+.idea/
+.vscode/
+*.iml
+*.ipr
+*.iws
+.gradle/
+local.properties
+.classpath
+.project
+.settings/
+
+# ==============================
+# Operating System
+# ==============================
+.DS_Store
+Thumbs.db
+Desktop.ini
+*~
+
+# ==============================
+# Logs and Temporary Files
+# ==============================
+*.log
+logs/
+tmp/
+temp/
+*.tmp
+*.bak
+
+# ==============================
+# Local MySQL Database
+# ==============================
+mysql-data/
+my_3307.ini
+run_my_mysql.ps1
+setup_db.ps1
+start_mysql.ps1
+stop_mysql.ps1
+stop
+*.sql.gz
+*.dump
+
+# ==============================
+# Uploaded and Generated Content
+# ==============================
+uploads/
+generated-audio/
+ocr-output/
+
+# ==============================
+# Python - Future OCR Services
+# ==============================
+__pycache__/
+*.pyc
+.venv/
+venv/
+.pytest_cache/
+
+# ==============================
+# Docker Local Configuration
+# ==============================
+docker-compose.override.yml
+
+
+
+# Sensitive backend configuration
+backend/src/main/resources/application-dev.yml
+backend/src/main/resources/application.yml
+
+# Docker configuration
+docker-compose.yml
+
+# Environment secrets
